@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Leo & Traza Aventuras",
+    "slug": "leo-traza-aventuras",
+    "scheme": "leotraza",
+    "version": "0.1.0",
+    "icon": "./assets/images/monster-character.jpg",
+    "splash": {
+      "image": "./assets/images/monster-character.jpg",
+      "resizeMode": "contain",
+      "backgroundColor": "#F1EAD8"
+    },
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "recordAudioAndroid": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.leotraza.aventuras"
+    },
+    "android": {
+      "package": "com.leotraza.aventuras",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/monster-character.jpg",
+        "backgroundColor": "#F1EAD8"
+      },
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "extra": {
+      "router": {
+        "headers": {
+          "Cross-Origin-Embedder-Policy": "credentialless",
+          "Cross-Origin-Opener-Policy": "same-origin"
+        }
+      },
+      "eas": {
+        "projectId": "00998371-33a0-4672-895e-8c469c9fc003"
+      }
+    }
+  }
+}

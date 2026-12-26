@@ -1,0 +1,18 @@
+export const colors = {
+  navy: "#10285C",
+  cyan: "#78D1DA",
+  pink: "#EF79A8",
+  cream: "#F1EAD8",
+  background: "#BDDCDF",
+  surface: "#FDF6E4",
+  surfaceElevated: "#FFFFFF",
+  primary: "#10285C",
+  secondary: "#78D1DA",
+  accent: "#EF79A8",
+  textPrimary: "#10285C",
+  textSecondary: "#52647D",
+  success: "#3D8C64",
+  warning: "#D59A32",
+  error: "#B64B4B",
+  border: "#C9D7D1",
+} as const;
